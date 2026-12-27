@@ -11,3 +11,8 @@ The rules are written in Markdown to make them easy to read, maintain and share.
 
 ## PDF versions
 PDF versions of the rules will be available in the GitHub Releases section.
+
+## References
+
+- [Sichuan Mahjong Rules – Mahjong Federation](https://mahjong.ru/articles/sbr-rules-mjs)
+- [Sichuan Bloody Rules (SBR) – Mahjong Picture Guide (PDF)](https://mahjongpictureguide.com/pdf/SBR-Reference.pdf)
