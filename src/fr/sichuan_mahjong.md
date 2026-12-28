@@ -8,7 +8,7 @@
 
 <p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.5<br>27 décembre 2026</p>
 
-<div style="page-break-after: always; break-after: page;"></div>
+<div style="break-after: page;"><!-- Page break --></div>
 
 ## 1. Présentation du jeu
 
@@ -37,6 +37,8 @@ Chaque famille comprend neuf valeurs, de 1 à 9, présentes chacune en quatre ex
   <img src="images/familles.png" alt="Familles">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ### 2.2. Les différentes combinaisons
 
 Les différentes combinaisons de tuiles sont les suivantes :
@@ -45,26 +47,27 @@ Les différentes combinaisons de tuiles sont les suivantes :
   <img src="images/combinaisons.png" alt="Combinaisons">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ### 2.3. Présentation des tuiles
 
 <p align="center">
   <img src="images/presentation-tuiles.png" alt="Presentation tuiles">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ## 3. Mise en place
 
 ### 3.1. Préparation du mur
 
 **Étape 1 : Mélanger les tuiles**
-
 Disposer toutes les tuiles face cachée sur la table, puis les mélanger soigneusement afin de les répartir de manière aléatoire.
 
 **Étape 2 : Déterminer qui commence la partie**
-
 Chaque joueur lance deux dés. Celui qui obtient la somme la plus élevée des deux dés commence la partie et devient le premier donneur. En cas d'égalité, les joueurs concernés relancent les dés.
 
 **Étape 3 : Construire les murs**
-
 Chaque joueur construit devant lui un mur composé de piles de deux tuiles superposées, face cachée. Les quatre murs sont répartis de la manière suivante :
 - Deux murs de 14 piles (28 tuiles par mur).
 - Deux murs de 13 piles (26 tuiles par mur).
@@ -75,8 +78,9 @@ Les joueurs rapprochent ensuite les quatre murs de manière à former un carré 
   <img src="images/construction-murs.png" alt="Construction murs">
 </p>
 
-**Étape 4 : Identifier le mur de départ**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Étape 4 : Identifier le mur de départ**
 Le donneur lance à nouveau les deux dés et additionne leurs valeurs. Il compte ensuite les murs dans le sens antihoraire, en commençant par le sien, qui correspond à 1. Le mur sur lequel il s'arrête est celui à partir duquel la distribution s'effectue.
 
 <p align="center">
@@ -86,7 +90,6 @@ Le donneur lance à nouveau les deux dés et additionne leurs valeurs. Il compte
 Le comptage se termine sur le mur C. C'est donc le mur de départ.
 
 **Étape 5 : Déterminer le point de départ de la pioche**
-
 Le donneur compte autant de piles que la valeur du plus petit dé, en partant de l'extrémité droite du mur du point de vue de son propriétaire. Il fait ensuite légèrement glisser les piles situées à gauche du point de séparation, afin de matérialiser le début de la pioche. Les piles comptées restent en place.
 
 <p align="center">
@@ -96,11 +99,9 @@ Le donneur compte autant de piles que la valeur du plus petit dé, en partant de
 ### 3.2. Distribution des tuiles
 
 **Étape 1 : Distribution des 12 premières tuiles**
-
 La distribution commence par le donneur (joueur A). Chaque joueur prélève à son tour quatre tuiles dans le mur (deux piles complètes), dans le sens antihoraire. Cette opération est répétée trois fois. À l'issue de ces trois tours de distribution, chaque joueur possède donc 12 tuiles dans sa main.
 
 **Étape 2 : Distribution des dernières tuiles**
-
 La distribution reprend avec le donneur, qui prélève deux tuiles supplémentaires dans le mur, tandis que les trois autres joueurs en prélèvent seulement une chacun.
 
 À l'issue de la distribution, le donneur possède donc 14 tuiles et les trois autres joueurs en possèdent 13 chacun.
@@ -127,6 +128,8 @@ La distribution reprend avec le donneur, qui prélève deux tuiles supplémentai
 
 La tuile n° 6, représentée dans l'illustration ci-dessus, reste dans le mur et constitue la première tuile disponible pour la pioche.
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ## 4. Déroulement de la partie
 
 Avant de commencer à jouer, chaque joueur choisit une famille à éliminer. La partie se poursuit ensuite à tour de rôle, dans le sens antihoraire.
@@ -149,6 +152,7 @@ Si vous ne disposez pas de cartes ou de plaquettes permettant d'indiquer la fami
 > - Il est interdit de déclarer un Pong exposé ou un Kong avec les tuiles de cette famille.
 > - Il est impossible de faire Mahjong tant qu'il reste des tuiles de cette famille dans sa main.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 ### 4.2. Déroulement d’un tour de jeu
 
@@ -169,7 +173,6 @@ Le nombre de tuiles indiqué dans l'illustration correspond au nombre total de t
 > [!CAUTION] Attention
 > Lorsqu'une pile comporte encore deux tuiles, il faut toujours piocher la tuile supérieure avant la tuile inférieure. Si seule la tuile inférieure est présente, celle-ci est directement piochée.
 
-
 #### 4.2.2. Récupérer une tuile défaussée
 
 Lorsqu'un joueur défausse une tuile, n'importe quel autre joueur peut la récupérer pour déclarer un Pong ou un Kong, ou pour faire Mahjong, sans attendre son propre tour.
@@ -178,6 +181,7 @@ Lorsqu'un joueur défausse une tuile, n'importe quel autre joueur peut la récup
 > - Seule la tuile qui vient d'être défaussée peut être récupérée.
 > - Il est interdit de récupérer une tuile défaussée pour former une paire ou une suite (Chow), sauf si cette tuile permet de faire Mahjong.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.2.3. Variante à deux ou trois joueurs
 
@@ -186,7 +190,6 @@ Le Mahjong du Sichuan se joue normalement à quatre joueurs. Il est toutefois po
 - À deux joueurs : deux joueurs réels et deux joueurs fantômes
 
 **Fonctionnement des joueurs fantômes**
-
 Lors de la distribution, chaque joueur fantôme reçoit 13 tuiles, qui restent face cachée devant sa place jusqu'à la fin de la partie.
 
 Lorsque vient le tour d'un joueur fantôme, un joueur réel pioche une tuile dans le mur et la défausse immédiatement à sa place.
@@ -198,12 +201,12 @@ Lorsque vient le tour d'un joueur fantôme, un joueur réel pioche une tuile dan
 > [!NOTE] Bon à savoir
 > - Les joueurs réels peuvent récupérer la tuile défaussée par un joueur fantôme pour déclarer un Pong, déclarer un Kong ou faire Mahjong, selon les règles habituelles.
 
-
 > [!CAUTION] Attention
 > - Les 13 tuiles attribuées à chaque joueur fantôme restent face cachée et ne doivent jamais être consultées, déplacées ou utilisées au cours de la partie.
 > - Les tuiles défaussées par les joueurs fantômes proviennent toujours du mur et jamais de leur main.
 > - Le donneur doit toujours être un joueur réel.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 ### 4.3. Pong
 
@@ -224,6 +227,7 @@ Lorsqu'un joueur possède deux tuiles identiques dans sa main et pioche une troi
 > [!NOTE] Bon à savoir
 > - Un Pong caché n'est pas une combinaison définitive. Le joueur peut à tout moment dissocier les trois tuiles qui le composent afin de former d'autres combinaisons, notamment des paires ou des suites.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.3.2. Pong exposé
 
@@ -240,19 +244,18 @@ Le joueur annonce « Pong », récupère la tuile défaussée, expose les trois 
 </p>
 
 **Présentation des tuiles du Pong exposé**
-
 La tuile récupérée pour former le Pong est placée horizontalement afin d'indiquer de quel joueur elle provient et de conserver cette information tout au long de la partie. Les deux autres tuiles sont placées verticalement.
 
 <p align="center">
   <img src="images/presentation-pong-expose.png" alt="Presentation pong expose">
 </p>
 
-**Modification de l’ordre du jeu**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Modification de l’ordre du jeu**
 Lorsqu'un joueur forme un Pong exposé, le jeu reprend à partir du joueur qui a récupéré la tuile et formé le Pong, et non de celui qui l'a défaussée, toujours dans le sens antihoraire. Les éventuels joueurs situés entre les deux passent alors leur tour.
 
 **Exemple :**
-
 Le joueur A défausse une tuile que le joueur C récupère pour former un Pong. Le joueur B passe donc son tour, puisque le jeu reprend à partir du joueur C. Après avoir formé son Pong, le joueur C défausse une tuile. C'est ensuite au joueur D de jouer.
 
 <p align="center">
@@ -270,6 +273,7 @@ Le joueur A défausse une tuile que le joueur C récupère pour former un Pong. 
 > - Si aucun Kong n'a été déclaré, le joueur doit posséder exactement 13 tuiles après sa défausse, en comptant les tuiles en main et celles exposées sur la table.
 > - Si un autre joueur souhaite faire Mahjong avec la même tuile défaussée, le Mahjong est prioritaire sur le Pong.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 ### 4.4. Kong
 
@@ -293,8 +297,9 @@ Lorsqu'un joueur possède trois tuiles identiques dans sa main et pioche lui-mê
   <img src="images/actions-kong-cache.png" alt="Déclarer → Poser → Repiocher → Défausser">
 </p>
 
-**Présentation des tuiles du Kong caché**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Présentation des tuiles du Kong caché**
 Les quatre tuiles d'un Kong caché peuvent être posées de deux manières :
 
 <p align="center">
@@ -320,7 +325,6 @@ Lorsqu'un joueur possède trois tuiles identiques dans sa main et récupère une
 </p>
 
 **Présentation des tuiles du Kong exposé**
-
 Comme pour le Pong exposé, la tuile récupérée pour former le Kong est placée horizontalement afin d'indiquer de quel joueur elle provient et de conserver cette information tout au long de la partie. Les trois autres tuiles sont placées verticalement.
 
 <p align="center">
@@ -328,11 +332,9 @@ Comme pour le Pong exposé, la tuile récupérée pour former le Kong est placé
 </p>
 
 **Modification de l’ordre du jeu**
-
 Lorsqu'un joueur forme un Kong exposé, le jeu reprend à partir du joueur qui a récupéré la tuile et formé le Kong, et non de celui qui l'a défaussée, toujours dans le sens antihoraire. Les éventuels joueurs situés entre les deux passent alors leur tour.
 
 **Exemple :**
-
 Le joueur A défausse une tuile que le joueur C récupère pour déclarer un Kong. Le joueur B passe donc son tour, puisque le jeu reprend à partir du joueur C. Après avoir déclaré son Kong et pioché une tuile supplémentaire, le joueur C défausse une tuile. C'est ensuite au joueur D de jouer.
 
 <p align="center">
@@ -343,6 +345,7 @@ Le joueur A défausse une tuile que le joueur C récupère pour déclarer un Kon
 > - Quel que soit le nombre de Kongs déclarés au cours d'un même tour, le joueur doit défausser une seule tuile pour terminer son tour, sauf s'il fait Mahjong.
 > - Si un autre joueur souhaite faire Mahjong avec la même tuile défaussée, le Mahjong est prioritaire sur le Kong.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.4.3. Kong ajouté
 
@@ -357,15 +360,15 @@ Lorsqu'un joueur possède trois tuiles identiques déjà exposées devant lui su
 </p>
 
 **Exemple : C transforme son Pong en Kong**
-
 A et B jouent normalement. C pioche, déclare son Kong, repioche puis défausse. D joue ensuite. Aucun joueur intermédiaire n'est sauté : même principe pour le Kong caché.
 
 <p align="center">
   <img src="images/ordre-jeu-kong-ajoute.png" alt="Ordre jeu kong ajoute">
 </p>
 
-**Présentation des tuiles du Kong ajouté**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Présentation des tuiles du Kong ajouté**
 Lorsqu'un joueur transforme un Pong exposé en Kong, il conserve la disposition initiale des trois tuiles. La quatrième tuile est placée horizontalement au-dessus de la tuile déjà orientée horizontalement.
 
 <p align="center">
@@ -381,12 +384,13 @@ Lorsqu'un joueur transforme un Pong exposé en Kong, il conserve la disposition 
 Le Mahjong est prioritaire sur la déclaration d'un Kong ajouté. Cette situation est appelée le vol du Kong. Lorsqu'un joueur pioche une quatrième tuile identique dans le mur et souhaite transformer son Pong exposé en Kong ajouté, un autre joueur peut récupérer cette tuile si elle lui permet de faire Mahjong. Dans ce cas, le Kong ajouté n'est pas validé. Le joueur conserve son Pong initial et ne bénéficie d'aucune pioche supplémentaire.
 
 **Exemple :**
-
 Le joueur A possède un Pong exposé de cinq de bambous. Il pioche un quatrième cinq de bambous dans le mur et annonce « Kong ». Le joueur B annonce « Mahjong », car cette tuile lui permet de compléter sa main gagnante. Le joueur B récupère alors la quatrième tuile et le joueur A conserve son Pong initial.
 
 <p align="center">
   <img src="images/vol-kong.png" alt="Vol kong">
 </p>
+
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.4.5. Kongs déclarés (nombre de tuiles)
 
@@ -473,6 +477,8 @@ Pour faire Mahjong selon cette configuration, le joueur doit former quatre combi
   <img src="images/mahjong-quatre-combinaisons.png" alt="Mahjong quatre combinaisons">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 #### 4.5.2. Mahjong avec sept paires
 
 Pour faire Mahjong selon cette configuration, le joueur doit former sept paires, soit un total de 14 tuiles. Les sept paires doivent être formées exclusivement à partir des tuiles conservées dans la main du joueur.
@@ -484,6 +490,7 @@ Pour faire Mahjong selon cette configuration, le joueur doit former sept paires,
 > [!NOTE] Bon à savoir
 > Quatre tuiles identiques conservées dans la main du joueur peuvent être utilisées pour former deux paires.
 
+<div style="break-after: page;"><!-- Page break --></div>
 
 ## 5. Fin de la partie
 

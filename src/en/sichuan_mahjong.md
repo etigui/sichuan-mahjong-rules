@@ -8,7 +8,7 @@
 
 <p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.5<br>27 December 2026</p>
 
-<div style="page-break-after: always; break-after: page;"></div>
+<div style="break-after: page;"><!-- Page break --></div>
 
 ## 1. Introduction
 
@@ -37,6 +37,8 @@ Each suit contains nine ranks, from 1 to 9, with four copies of each. Winds, dra
   <img src="images/tile-suits.png" alt="Suits">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ### 2.2. Types of sets
 
 The different tile combinations are as follows:
@@ -45,26 +47,27 @@ The different tile combinations are as follows:
   <img src="images/tile-combinations.png" alt="Tile combinations">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ### 2.3. Tile identification
 
 <p align="center">
   <img src="images/tile-identification.png" alt="Tile identification">
 </p>
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 ## 3. Setup
 
 ### 3.1. Preparing the wall
 
 **Step 1: Shuffle the tiles**
-
 Place all the tiles face down on the table and shuffle them thoroughly to randomise their arrangement.
 
 **Step 2: Determine who starts the game**
-
 Each player rolls two dice. The player with the highest total starts the game and becomes the first dealer. In the event of a tie, the tied players roll again.
 
 **Step 3: Build the walls**
-
 Each player builds a wall in front of them, consisting of stacks of two face-down tiles. The four walls are arranged as follows:
 - Two walls of 14 stacks (28 tiles per wall).
 - Two walls of 13 stacks (26 tiles per wall).
@@ -76,7 +79,6 @@ The players then bring the four walls together to form a square in the centre of
 </p>
 
 **Step 4: Identify the starting wall**
-
 The dealer rolls both dice again and adds their values. They then count the walls counterclockwise, starting with their own wall as 1. The wall on which the count ends is the wall from which dealing begins.
 
 <p align="center">
@@ -86,7 +88,6 @@ The dealer rolls both dice again and adds their values. They then count the wall
 The count ends on wall C, which is therefore the starting wall.
 
 **Step 5: Determine the starting point for drawing tiles**
-
 The dealer counts as many stacks as the value of the lower die, starting at the right-hand end of the wall from its owner's perspective. They then slide the stacks to the left of the break slightly to mark the starting point for drawing tiles. The counted stacks remain in place.
 
 <p align="center">
@@ -96,11 +97,9 @@ The dealer counts as many stacks as the value of the lower die, starting at the 
 ### 3.2. Dealing the tiles
 
 **Step 1: Deal the first 12 tiles**
-
 Dealing begins with the dealer (player A). Each player in turn takes four tiles from the wall (two complete stacks), proceeding counterclockwise. This process is repeated three times. After these three rounds of dealing, each player has 12 tiles in their hand.
 
 **Step 2: Deal the remaining tiles**
-
 Dealing resumes with the dealer, who takes two additional tiles from the wall, while each of the other three players takes just one.
 
 At the end of the deal, the dealer has 14 tiles and each other player has 13.
@@ -168,6 +167,8 @@ The tile counts shown in the illustration refer to the total number of tiles bel
 > [!CAUTION] Caution
 > When a stack still contains two tiles, always draw the upper tile before the lower one. If only the lower tile remains, draw it directly.
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 #### 4.2.2. Claiming a discarded tile
 
 When a player discards a tile, any other player may claim it to declare a pung or a kong, or to declare Mahjong, without waiting for their own turn.
@@ -183,7 +184,6 @@ Sichuan Mahjong is normally played by four players. However, the game can be ada
 - Two players: two real players and two ghost players
 
 **How ghost players work**
-
 During the deal, each ghost player receives 13 tiles, which remain face down in front of their seat until the end of the game.
 
 When a ghost player's turn comes, a real player draws a tile from the wall and immediately discards it on the ghost player's behalf.
@@ -218,6 +218,8 @@ When a player holds two identical tiles and draws a third matching tile from the
 > [!NOTE] Good to know
 > - A concealed pung is not a fixed set. The player may separate its three tiles at any time to form other combinations, including pairs or sequences.
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 #### 4.3.2. Exposed pung
 
 An exposed pung is formed when a player holds two identical tiles and claims a third matching tile just discarded by another player.
@@ -233,7 +235,6 @@ The player calls “Pung”, claims the discarded tile, exposes all three tiles 
 </p>
 
 **Arranging the tiles of an exposed pung**
-
 The claimed tile is placed horizontally to indicate which player discarded it and preserve this information throughout the game. The other two tiles are placed vertically.
 
 <p align="center">
@@ -241,11 +242,11 @@ The claimed tile is placed horizontally to indicate which player discarded it an
 </p>
 
 **Change in the order of play**
-
 When a player forms an exposed pung, play resumes from the player who claimed the tile and formed the pung, rather than from the player who discarded it, still proceeding counterclockwise. Any players between them miss their turns.
 
-**Example:**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Example:**
 Player A discards a tile that player C claims to form a pung. Player B therefore misses their turn, since play resumes from player C. After forming the pung, player C discards a tile. Player D then takes their turn.
 
 <p align="center">
@@ -271,6 +272,8 @@ A kong is a set of four identical tiles. When a player declares a kong, they mus
 > - If the replacement tile drawn from the wall after declaring a kong allows the player to form another kong, they may declare it and draw another replacement tile.
 > - Regardless of how many kongs are declared during the same turn, the player discards only one tile to end their turn, unless they declare Mahjong.
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 #### 4.4.1. Concealed kong
 
 When a player holds three identical tiles and draws a fourth matching tile from the wall, they may declare a concealed kong. The player calls “Kong”, places the four tiles in front of them using one of the two arrangements described below, and draws a replacement tile before discarding.
@@ -284,7 +287,6 @@ When a player holds three identical tiles and draws a fourth matching tile from 
 </p>
 
 **Arranging the tiles of a concealed kong**
-
 The four tiles of a concealed kong can be laid out in two ways:
 
 <p align="center">
@@ -295,6 +297,8 @@ The four tiles of a concealed kong can be laid out in two ways:
 > - The player may choose to keep all four tiles in their hand to use in other combinations.
 > - Unlike an exposed kong, a concealed kong does not change the order of play. No player therefore misses their turn.
 > - On their first turn, the dealer may declare a concealed kong if their initial hand already contains four identical tiles. They must then draw a replacement tile before discarding.
+
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.4.2. Exposed kong
 
@@ -309,7 +313,6 @@ When a player holds three identical tiles and claims a fourth matching tile just
 </p>
 
 **Arranging the tiles of an exposed kong**
-
 As with an exposed pung, the claimed tile is placed horizontally to indicate which player discarded it and preserve this information throughout the game. The other three tiles are placed vertically.
 
 <p align="center">
@@ -317,11 +320,11 @@ As with an exposed pung, the claimed tile is placed horizontally to indicate whi
 </p>
 
 **Change in the order of play**
-
 When a player forms an exposed kong, play resumes from the player who claimed the tile and formed the kong, rather than from the player who discarded it, still proceeding counterclockwise. Any players between them miss their turns.
 
-**Example:**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Example:**
 Player A discards a tile that player C claims to declare a kong. Player B therefore misses their turn, since play resumes from player C. After declaring the kong and drawing a replacement tile, player C discards a tile. Player D then takes their turn.
 
 <p align="center">
@@ -344,8 +347,9 @@ When a player has three identical tiles already exposed on the table (an exposed
   <img src="images/added-kong-actions.png" alt="Draw → Add → Draw replacement → Discard">
 </p>
 
-**Example: C upgrades a pung to a kong**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Example: C upgrades a pung to a kong**
 A and B play normally. C draws, declares a kong, draws a replacement tile and discards. D plays next. No intervening player misses their turn: the same principle applies to a concealed kong.
 
 <p align="center">
@@ -353,7 +357,6 @@ A and B play normally. C draws, declares a kong, draws a replacement tile and di
 </p>
 
 **Arranging the tiles of an added kong**
-
 When a player upgrades an exposed pung to a kong, they retain the original arrangement of the three tiles. The fourth tile is placed horizontally above the tile that is already horizontal.
 
 <p align="center">
@@ -367,8 +370,9 @@ When a player upgrades an exposed pung to a kong, they retain the original arran
 
 Mahjong takes priority over the declaration of an added kong. This situation is known as robbing the kong. When a player draws a fourth matching tile from the wall and wishes to upgrade an exposed pung to an added kong, another player may claim that tile if it completes their winning hand. In this case, the added kong is not completed. The original player retains their pung and does not draw a replacement tile.
 
-**Example:**
+<div style="break-after: page;"><!-- Page break --></div>
 
+**Example:**
 Player A has an exposed pung of the five of bamboo. They draw a fourth five of bamboo from the wall and call “Kong”. Player B calls “Mahjong”, because that tile completes their winning hand. Player B then claims the fourth tile and player A retains their original pung.
 
 <p align="center">
@@ -438,6 +442,8 @@ A winning hand can take two forms:
 - Four sets and a pair
 - Seven pairs
 
+<div style="break-after: page;"><!-- Page break --></div>
+
 When a player draws a tile from the wall that completes their winning hand, they may declare Mahjong. If the winning tile has just been discarded by another player, they must declare Mahjong before claiming it. In either case, the player shows their winning hand to the other players and ends their participation in the game without discarding a tile. Under the Sichuan Mahjong Blood Battle rules, the other players continue playing.
 
 > [!NOTE] Good to know
@@ -467,6 +473,8 @@ To declare Mahjong with this configuration, the player must form seven pairs, fo
 
 > [!NOTE] Good to know
 > Four identical tiles concealed in the player's hand may be used to form two pairs.
+
+<div style="break-after: page;"><!-- Page break --></div>
 
 ## 5. End of the game
 
