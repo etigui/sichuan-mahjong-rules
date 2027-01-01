@@ -6,7 +6,7 @@
   <img src="images/cover.png" alt="Sichuan Mahjong" width="420">
 </p>
 
-<p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.5<br>27 December 2026</p>
+<p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.6<br>1 January 2027</p>
 
 <div style="break-after: page;"><!-- Page break --></div>
 
@@ -448,12 +448,15 @@ When a player draws a tile from the wall that completes their winning hand, they
 
 > [!NOTE] Good to know
 > - If the 14 tiles received during the deal form a winning hand for the dealer, they may declare Mahjong on their first turn without discarding a tile.
+> - A player may claim a discarded tile to complete a chow or a pair, but only if that tile allows them to declare Mahjong.
 > - When several players declare Mahjong using the same discarded tile, they are considered simultaneous winners. Neither the speed of their declarations nor their seating positions gives them priority.
 
 > [!CAUTION] Caution
 > - All tiles must be used to form the winning hand.
 > - A player cannot declare Mahjong while holding one or more tiles of their missing suit.
 > - When several players claim the same discard, Mahjong always takes priority over a pung or a kong.
+
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.5.1. Mahjong with four sets and a pair
 
@@ -462,6 +465,8 @@ To declare Mahjong with this configuration, the player must form four sets and a
 <p align="center">
   <img src="images/mahjong-four-sets-and-pair.png" alt="Mahjong with four sets and a pair">
 </p>
+
+<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.5.2. Mahjong with seven pairs
 

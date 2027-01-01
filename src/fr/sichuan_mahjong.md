@@ -6,7 +6,7 @@
   <img src="images/couverture.png" alt="Mahjong du Sichuan" width="420">
 </p>
 
-<p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.5<br>27 décembre 2026</p>
+<p align="center" style="margin: 0; line-height: 1.35;">Version 2.0.6<br>1 Janvier 2027</p>
 
 <div style="break-after: page;"><!-- Page break --></div>
 
@@ -445,7 +445,6 @@ Chaque Kong déclaré, qu'il soit caché, exposé ou ajouté, augmente d'une tui
   </tbody>
 </table>
 
-
 \* En supposant qu'aucun Pong exposé n'a été formé.
 
 ### 4.5. Mahjong (Hu)
@@ -458,10 +457,12 @@ Une main gagnante peut se présenter sous deux configurations :
 
 Lorsqu'un joueur pioche dans le mur une tuile lui permettant de compléter sa main gagnante, il peut annoncer Mahjong. Si la tuile gagnante vient d'être défaussée par un autre joueur, il doit annoncer Mahjong avant de la récupérer. Dans les deux cas, le joueur présente sa main gagnante aux autres joueurs et termine sa participation à la partie sans défausser de tuile. Selon les règles du Mahjong du Sichuan (Blood Battle), les autres joueurs poursuivent la partie.
 
+<div style="break-after: page;"></div>
+
 > [!NOTE] Bon à savoir
 > - Si les 14 tuiles reçues lors de la distribution permettent au donneur de former une main gagnante, il peut annoncer Mahjong dès son premier tour, sans défausser de tuile.
+> - Un joueur peut récupérer une tuile défaussée pour compléter une suite (Chow) ou une paire, uniquement si cette tuile lui permet de faire Mahjong.
 > - Lorsque plusieurs joueurs font Mahjong à partir de la même tuile défaussée, ils sont considérés comme gagnants simultanément. Ni la rapidité de l'annonce ni la position des joueurs autour de la table ne donnent de priorité.
-
 
 > [!CAUTION] Attention
 > - Toutes les tuiles doivent être utilisées pour former la main gagnante.
@@ -476,8 +477,6 @@ Pour faire Mahjong selon cette configuration, le joueur doit former quatre combi
 <p align="center">
   <img src="images/mahjong-quatre-combinaisons.png" alt="Mahjong quatre combinaisons">
 </p>
-
-<div style="break-after: page;"><!-- Page break --></div>
 
 #### 4.5.2. Mahjong avec sept paires
 
